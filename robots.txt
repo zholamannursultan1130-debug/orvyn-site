@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://genuine-stardust-7ed58d.netlify.app/sitemap.xml
+Sitemap: https://zholamannursultan1130-debug.github.io/orvyn-site/sitemap.xml
